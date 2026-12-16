@@ -1,0 +1,30 @@
+check_name,n_records,example
+variants: protein_change written p.G12C style,99,ORG-BR-125
+drug_response: id only matches after trim/upper,10,org-cr-344
+drug_response: duplicate model/compound/release,4,ORG-LU-181
+variants: id only matches after trim/upper,3,org-pa-686
+drug_response: model_id not in models,2,ORG-LU-999
+copy_number: duplicate model/gene,1,ORG-LU-790
+drug_response: ic50 <= 0,1,ORG-LU-414
+expression: negative or missing tpm,1,ORG-LU-339
+variants: duplicate model/gene/change,1,ORG-LU-339
+variants: vaf missing or outside 0-1,1,ORG-LU-344
+copy_number: model_id not in models,0,
+copy_number: negative copy number,0,
+drug_response: auc missing or negative,0,
+drug_response: compound name differs by case/space,0,
+drug_response: ic50 missing but not marked censored,0,
+drug_response: released_at missing or in the future,0,
+drug_response: two releases share the latest released_at,0,
+expression: duplicate model/gene,0,
+expression: model_id not in models,0,
+models with no drug_response,0,
+models: duplicate model_id,0,
+models: established_date in the future,0,
+models: id does not match ORG-XX-nnn,0,
+models: id has spaces or lower case,0,
+models: patient_id not in patients,0,
+models: tissue spelled several ways (case/space),0,
+patients: age outside 0-110 or missing,0,
+patients: duplicate patient_id,0,
+variants: model_id not in models,0,

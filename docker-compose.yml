@@ -1,0 +1,28 @@
+# docker compose build
+# docker compose run --rm pipeline     raw files -> curated tables -> outputs/organoid.duckdb (+ CSVs, logs/)
+# docker compose run --rm sql          Challenge 2 queries -> outputs/sql/q1.csv .. q4.csv
+# docker compose run --rm tests        the full automated test suite
+# docker compose up app                the web app at http://localhost:8080
+x-common: &common
+  build: .
+  image: organoid-screen
+  volumes:
+    - ./data:/app/data:ro          # inputs, never modified
+    - ./outputs:/app/outputs       # database, result CSVs, query results
+    - ./logs:/app/logs             # structured JSON-lines logs
+
+services:
+  pipeline:
+    <<: *common
+    command: ["Rscript", "run_pipeline.R"]
+  sql:
+    <<: *common
+    command: ["Rscript", "run_challenge2.R"]
+  tests:
+    <<: *common
+    command: ["Rscript", "run_tests.R"]
+  app:
+    <<: *common
+    command: ["Rscript", "-e", "shiny::runApp('app.R', host = '0.0.0.0', port = 8080)"]
+    ports:
+      - "8080:8080"

@@ -1,0 +1,6 @@
+model_id,tissue,kras_g12c_vaf,sotorasib_auc,tissue_median_sotorasib_auc,n_models_in_tissue
+ORG-CR-450,colorectal,0.239,0.393,0.873,15
+ORG-CR-187,colorectal,0.537,0.41,0.873,15
+ORG-LU-969,lung,0.294,0.475,0.804,15
+ORG-LU-709,lung,0.485,0.534,0.804,15
+ORG-PA-686,pancreas,0.484,0.496,0.8314999999999999,12

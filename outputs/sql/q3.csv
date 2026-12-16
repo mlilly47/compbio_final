@@ -1,0 +1,11 @@
+compound,n_models_tested,n_censored_ic50,n_with_auc,median_auc
+5-fluorouracil,46,0,46,0.6285000000000001
+adagrasib,51,37,51,0.839
+alpelisib,48,11,48,0.727
+gemcitabine,45,0,45,0.455
+olaparib,51,34,51,0.807
+osimertinib,51,36,51,0.817
+oxaliplatin,51,0,51,0.578
+paclitaxel,55,0,55,0.523
+sotorasib,49,40,49,0.868
+trametinib,55,0,55,0.577
